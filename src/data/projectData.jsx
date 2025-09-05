@@ -3,7 +3,7 @@ import Wish_Stone_Building from "../assets/project2.jpg";
 import Parkinston_House from "../assets/project3.jpg";
 import Oregano_Height from "../assets/project4.jpg";
 
-export const projectData = [
+const projectData = [
   {
     image: Wildstone_Infra_Hotel,
     title: "Wildstone Infra Hotel",
@@ -25,3 +25,4 @@ export const projectData = [
     address: "2464 Royal Ln. Mesa, New Jersey",
   },
 ];
+export default projectData;

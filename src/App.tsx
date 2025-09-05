@@ -6,6 +6,8 @@ import AboutUs from "./components/AboutUs";
 import Services from "./components/Services";
 import Contact from "./components/ContactUs";
 import Consultation from "./components/Consultation";
+import Project from "./components/Project";
+import ContactForm from "./components/ContactForm";
 
 function App() {
   return (
@@ -18,6 +20,8 @@ function App() {
         <Services />
         <Contact />
         <Consultation />
+        <Project />
+        <ContactForm />
         <Footer />
       </div>
     </>
